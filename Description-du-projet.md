@@ -13,5 +13,4 @@ Dans un second temps un programme transformant ce fichier pcap en COMTRADE sera 
 ## Schémas
 
 [Schémas](https://drive.google.com/file/d/1U780cBKay0g2jNY0L636YluKDFLbIYTa/view?usp=sharing)
-[r](https://www.draw.io/embed2.js?&fetch=https%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1U780cBKay0g2jNY0L636YluKDFLbIYTa%26export%3Ddownload)
-<script type="text/javascript" src="https://www.draw.io/embed2.js?&fetch=https%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1U780cBKay0g2jNY0L636YluKDFLbIYTa%26export%3Ddownload"></script>
+[rd](https://drive.google.com/file/d/1U780cBKay0g2jNY0L636YluKDFLbIYTa/view?usp=sharing)
