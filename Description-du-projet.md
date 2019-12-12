@@ -19,3 +19,5 @@ Les schémas décrivent le principe de fonctionnement, ainsi que l'architecture.
 ## Génération de l' application
 
 voir fichier [Readme oscillo](https://github.com/watare/oscillo)
+
+dans le projet oscillo la partie client a déjà été construite avec la commande ng-build. Pour modifier la partie client voir le projet [oscilloApp](https://github.com/watare/oscilloApp/) 
